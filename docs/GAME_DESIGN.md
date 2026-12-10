@@ -5,9 +5,12 @@ The project owner selected A: **A Strange Day in Sweden**, a daily-life voice ad
 
 Candidate scenes: missing key, impossible fika on a limited budget, wrong train, lost-and-found. Select one first; do not implement all.
 
-## Candidate first scenario: The Missing Key (pending approval)
-A friendly neighbour knows something about a misplaced key. Player asks for help, describes the item, requests location information, and identifies its location. Possible language: Hej; Kan du hjälpa mig?; Var är nyckeln?; Vilken färg?; Jag förstår inte; Kan du säga det igen? Accept single words when meaningful. Keep clues available through speech. Use humour and a small surprise, not arbitrary language traps.
+## First scenario direction: Var är mina nycklar? (family treasure hunt)
 
-Suggested MVP: one NPC, one complete scenario, approximately 3–5 minutes, beginner Swedish A1–A2 (design target, not a validated rating).
+The owner responded positively to replacing the neighbour premise with a domestic family treasure hunt. Develop this direction; detailed mechanics remain proposals pending review.
 
-Open decisions: exact plot, characters, canonical facts, disclosure conditions, task completion, difficulty, hint sequence, and failure/retry mechanics. Decide with owner before implementation. Avoid unnecessarily punitive timers and avoid claiming the game teaches real skills without testing.
+Proposed story: on a Monday morning, the player cannot find their keys. A fictional spouse (working name Emma) is preparing breakfast and knows that the child (working name Oliver) played with the keys yesterday. Oliver knows where he hid them during a treasure hunt. The player speaks Swedish to family members, asks for clues and searches virtual locations by voice. The game narrates search results; no essential clue depends on visual UI.
+
+Information gap: spouse knows who last handled the keys but not their location; child knows the hiding place; player initially knows only that keys are missing. Working language themes: family, household objects, furniture, colours, location, help requests, clarification. Suggested utterances: Var är mina nycklar?; Kan du hjälpa mig?; Var ska jag leta?; Under sängen; Kan du säga det igen?
+
+Proposed MVP: first validate the speech loop and child-only scenario, then add spouse and simple NPC switching if feasible. Final first-level scope, exact hiding location, clues, search actions, victory condition and hint sequence remain open. No implementation authorized by this story decision alone.
