@@ -57,5 +57,15 @@
 - Consolidated architecture and roadmap to remove superseded Azure/Speechstate integration instructions. M1 split into mock scaffold, live speech and voice-only loop. Owner prefers learning by inspecting running code.
 - No application code, dependency installation or live tests performed. Next: clone repository, inspect local environment and ask Cursor to plan M1a only.
 
+## 2026-12-10 — M1a: Mock speech engine
+- Contributor: AI assistance, after the owner configured Node.js 26.15.0 with nvm and the architect approved the revised M1a plan.
+- Added a Vite/React console, an Express health endpoint, and an XState speech actor with mock capture, transcription, synthesis, and playback. No OpenAI client and no microphone recording.
+- Node is pinned with `.nvmrc` (`26.15.0`) and `package.json` `engines.node` (`>=26.15.0 <27`). `.npmrc` sets `engine-strict=true`. Frontend port 5180, backend port 8790. Ports 5173, 5174, 8787, and 8788 were left untouched because other local apps use them.
+- Direct versions: React 19.3.1, TypeScript 7.0.2, Vite 8.4.2, Vitest 5.1.2, XState 5.33.5, Zod 4.6.7, Express 5.3.0.
+- Tests and checks with Node v26.15.0: `npm run typecheck` passed, `npm test` passed (16 tests), `npm run build` passed. Repeated before commit: typecheck, 16 tests, and build passed again.
+- Owner manual acceptance passed: normal transcription, speech completion, listening/speaking mutual exclusion, cancellation, no input, transcription failure, and synthesis failure.
+- Rationale: prove turn-taking, cancellation, and stale-result handling before live speech in M1b.
+- Next: code review and study of the M1a implementation. M1b is not started. Live OpenAI speech, microphone capture, and automatic end-of-turn remain out of scope.
+
 ## Log template
 Date / milestone / contributor (human or AI assistance) / changes / rationale / tests and results / issues / next steps.
