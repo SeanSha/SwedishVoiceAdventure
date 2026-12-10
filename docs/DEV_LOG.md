@@ -28,5 +28,11 @@
 - Added V1 requirement and proposed contextual phrase library, visual cards plus voice-only help, separate from gameplay clues. Audio and ASR coordination to be verified during implementation.
 - No application code or audio playback tests performed. UI details, exact phrase inventory and speech provider remain open.
 
+## 2026-12-10 — M0: Intent handling direction
+- Owner approved Single Intent + Multiple Slots for V1; multi-intent execution deferred.
+- Owner prefers to understand the high-level design now and revisit concrete changes after seeing the working implementation and code.
+- Recorded provisional intent groups and structured output shape; final schemas, policy and statechart are still open.
+- Next: dialogue policy, then statechart and technical architecture. No application code or tests run.
+
 ## Log template
 Date / milestone / contributor (human or AI assistance) / changes / rationale / tests and results / issues / next steps.
