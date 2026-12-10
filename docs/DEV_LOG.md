@@ -23,5 +23,10 @@
 - Recorded proposed baseline: four rooms, Emma and Oliver with separate knowledge, keys inside the blue toy box; exact details and clue rules still open.
 - Next: design intent/slot mapping and deterministic action outcomes. No application code or tests run.
 
+## 2026-12-10 — M0: Beginner phrase support
+- Owner requested Swedish example phrases, English explanations and audible pronunciation so players with little prior Swedish can participate.
+- Added V1 requirement and proposed contextual phrase library, visual cards plus voice-only help, separate from gameplay clues. Audio and ASR coordination to be verified during implementation.
+- No application code or audio playback tests performed. UI details, exact phrase inventory and speech provider remain open.
+
 ## Log template
 Date / milestone / contributor (human or AI assistance) / changes / rationale / tests and results / issues / next steps.
