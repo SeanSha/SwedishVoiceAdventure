@@ -17,3 +17,8 @@ Select a manageable number of measures: task completion, annotated intent accura
 - Examples match the current context, do not reveal hidden facts, and never require exact repetition for task progress.
 - Help playback does not trigger ASR self-recognition, execute a search or advance mission state; the pending turn resumes afterward.
 - Example exposure and prompted utterances are distinguishable from independent language use. Test with beginners or proxy users and report limitations.
+
+## OpenAI-first speech and validation checks
+- Mock speech actor and NLU providers in Vitest; test correct and invalid searches, wrong room/relation, missing slots, unknown intents, hidden fact disclosure and no world mutation on help or malformed output.
+- Zod runtime schema rejection is distinct from policy rejection of well-formed but impossible actions.
+- Live OpenAI smoke test: Swedish and English samples, bounded recording, transcript, faithful reading of approved text, slow/replay behavior, playback completion, timeout, cancellation, no self-recognition and usage tracking. Realtime speech generation is not guaranteed verbatim; report observed errors and investigate alternatives if fidelity fails. No live test without credentials and microphone.
