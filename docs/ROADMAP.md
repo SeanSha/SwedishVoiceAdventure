@@ -8,3 +8,6 @@ M4 Playable MVP: integrate one scenario, run voice-only playtests, fix issues; a
 M5 Course submission: peer feedback, README, test results, statechart, presentation and demo. Confirm actual schedule before assigning dates.
 
 V2–V4: separate future milestones, no implementation during V1 unless explicitly approved.
+
+## M1 implementation boundary — recommended
+Scaffold minimal React/TypeScript and Node backend, add Speechstate actor and compatible XState v5, token endpoint and local environment template. One Start button for browser permission; fixed Swedish utterance and recognition echo (not a completed game). Display transcript and actual speech events. Verify repeated turns and no-input handling in Chrome on localhost. No LLM, game world, RAG, avatar or camera yet. Check slow/English speech capabilities in a focused spike. Record results and remaining blockers; do not claim a working microphone test if credentials/hardware unavailable. Owner may revisit design once a working prototype exists.
