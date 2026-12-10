@@ -18,5 +18,10 @@
 - First validate one NPC, then consider multi-NPC switching. This implementation sequence is a recommendation, not a finalized requirement.
 - Next: agree canonical world facts, voice search actions, clues and success criteria. No application code or tests run.
 
+## 2026-12-10 — M0: World model and incremental implementation
+- Owner agreed to a fixed hiding location first, then optional finite randomization after the voice loop works.
+- Recorded proposed baseline: four rooms, Emma and Oliver with separate knowledge, keys inside the blue toy box; exact details and clue rules still open.
+- Next: design intent/slot mapping and deterministic action outcomes. No application code or tests run.
+
 ## Log template
 Date / milestone / contributor (human or AI assistance) / changes / rationale / tests and results / issues / next steps.
