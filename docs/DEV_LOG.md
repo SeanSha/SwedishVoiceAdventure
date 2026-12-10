@@ -45,5 +45,11 @@
 - Verified Speechstate v2.16.0 dependency on XState ^5.21.0 and token URL implementation; Azure Swedish standard ASR/TTS and published free-tier quotas checked. Documented limitations of slow speech and bilingual recognition, and GPL-3.0 review requirement.
 - No installation, runtime tests, Azure resource creation or app code performed. Next: Cursor planning and M1 smoke test, subject to course AI rules and credentials.
 
+## 2026-12-10 — M0: OpenAI-first provider decision
+- Owner selected OpenAI for both ASR and TTS to centralize billing and management; Azure-specific V1 setup superseded.
+- Checked current OpenAI transcription and TTS guidance and Speechstate v2.16.0 ASR source. Recommended gpt-transcribe and Realtime speech generation spike, not deprecated TTS models. Native Speechstate OpenAI ASR not established; course approval required if alternate platform is used.
+- Retain proposed Zod and Vitest, with beginner-friendly hands-on explanation. Owner expressed interest in eventually building a Speechstate-like tool; keep that separate from V1 scope.
+- No code, credentials, installs, API calls or runtime audio tests performed. Next: confirm course compatibility and test the minimal speech adapter path.
+
 ## Log template
 Date / milestone / contributor (human or AI assistance) / changes / rationale / tests and results / issues / next steps.
