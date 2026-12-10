@@ -40,5 +40,10 @@
 - Statechart and precise transitions remain subject to review and technical compatibility checks. No application code or tests run.
 - Next: confirm the statechart direction and select/verify the V1 technical architecture.
 
+## 2026-12-10 — M0: Technical architecture lesson
+- Owner requested the next lesson after statechart design. Recorded recommended implementation baseline and first speech-loop milestone; technical choices are architect proposals pending owner review.
+- Verified Speechstate v2.16.0 dependency on XState ^5.21.0 and token URL implementation; Azure Swedish standard ASR/TTS and published free-tier quotas checked. Documented limitations of slow speech and bilingual recognition, and GPL-3.0 review requirement.
+- No installation, runtime tests, Azure resource creation or app code performed. Next: Cursor planning and M1 smoke test, subject to course AI rules and credentials.
+
 ## Log template
 Date / milestone / contributor (human or AI assistance) / changes / rationale / tests and results / issues / next steps.
