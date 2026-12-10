@@ -12,5 +12,11 @@
 - Documentation updated with AI assistance; no application code or tests run.
 - Next: agree the first scenario and its voice-only gameplay before specifying intents and state transitions.
 
+## 2026-12-10 — M0: Family treasure hunt direction
+- Owner preferred a realistic home setting to asking a neighbour about missing keys and responded positively to the family treasure hunt revision.
+- Proposed two fictional NPCs with different knowledge: spouse knows the child handled the keys; child knows the hiding location.
+- First validate one NPC, then consider multi-NPC switching. This implementation sequence is a recommendation, not a finalized requirement.
+- Next: agree canonical world facts, voice search actions, clues and success criteria. No application code or tests run.
+
 ## Log template
 Date / milestone / contributor (human or AI assistance) / changes / rationale / tests and results / issues / next steps.
