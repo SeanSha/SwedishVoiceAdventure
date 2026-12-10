@@ -51,5 +51,11 @@
 - Retain proposed Zod and Vitest, with beginner-friendly hands-on explanation. Owner expressed interest in eventually building a Speechstate-like tool; keep that separate from V1 scope.
 - No code, credentials, installs, API calls or runtime audio tests performed. Next: confirm course compatibility and test the minimal speech adapter path.
 
+## 2026-12-10 — M0: Original speech engine decision and M1 planning
+- Owner selected independent lightweight XState speech module inspired by Speechstate, OpenAI-only speech APIs, no Speechstate dependency.
+- Owner chose not to contact course staff at present; alternate-platform acceptance remains unconfirmed. No staff approval claimed.
+- Consolidated architecture and roadmap to remove superseded Azure/Speechstate integration instructions. M1 split into mock scaffold, live speech and voice-only loop. Owner prefers learning by inspecting running code.
+- No application code, dependency installation or live tests performed. Next: clone repository, inspect local environment and ask Cursor to plan M1a only.
+
 ## Log template
 Date / milestone / contributor (human or AI assistance) / changes / rationale / tests and results / issues / next steps.
