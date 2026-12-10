@@ -34,5 +34,11 @@
 - Recorded provisional intent groups and structured output shape; final schemas, policy and statechart are still open.
 - Next: dialogue policy, then statechart and technical architecture. No application code or tests run.
 
+## 2026-12-10 — M0: Dialogue policy and statechart lesson
+- Owner requested the next lesson following the rule-based dialogue policy proposal. Recorded the deterministic policy as the working agreed direction.
+- Added a proposed reusable voice dialogue statechart covering listening, NLU, policy, execution, generation, repair, language assistance, and completion.
+- Statechart and precise transitions remain subject to review and technical compatibility checks. No application code or tests run.
+- Next: confirm the statechart direction and select/verify the V1 technical architecture.
+
 ## Log template
 Date / milestone / contributor (human or AI assistance) / changes / rationale / tests and results / issues / next steps.
