@@ -15,3 +15,6 @@ A player completes the scenario entirely by voice after setup; paraphrases and k
 
 ## Exclusions
 No curriculum RAG, 3D rendering, webcam, complex game engine, validated CEFR assessment or production accounts in V1.
+
+## V1 requirement — Beginner phrase support (owner request, 2026-12-10)
+Players with little or no previous Swedish instruction must have access to context-relevant Swedish example phrases, English meanings/usage explanations and audible Swedish pronunciation examples. Support both optional visual phrase cards and a voice-only help path. A player may listen, replay, and then respond freely; example phrases are suggestions, not required scripts. Provide an introductory survival phrase guide before play and contextual examples during play. Help must not reveal hidden game facts or execute game actions. Suggested initial UX: 3–5 useful phrases at a time; Swedish audio at normal and slower speed where supported. The exact UI and phrase count are proposals. Allow an English help command and/or an English voice-help fallback for beginners, subject to ASR implementation verification.
