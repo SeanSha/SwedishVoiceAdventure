@@ -31,3 +31,37 @@ Separate language help (how to say something) from game hints (what to do). Prop
 The owner approved Single Intent + Multiple Slots per spoken turn. Select one primary intent; extract all relevant slots for that intent. When independent requests compete, handle the primary request and clarify or invite the player to restate the remaining request when needed. Do not silently execute additional actions. Multi-intent execution is deferred. This decision may be revisited after the owner reviews working code and a playable prototype.
 
 Working intent groups (names are provisional): game actions (TALK_TO, MOVE_TO, ASK_LOCATION, SEARCH, ASK_HINT, DESCRIBE_ROOM, CONFIRM, DENY; ordinary conversational acts such as GREET and REQUEST_HELP as needed); learning support (REQUEST_EXAMPLE, PLAY_EXAMPLE, TRANSLATE, REPEAT, SLOW_DOWN, SIMPLIFY, EXPLAIN_WORD); system controls (PAUSE, RESUME, RESTART, QUIT) and UNKNOWN as a repair outcome. Reconcile aliases from earlier draft sections before implementation; distinguish NPC replay from example replay using current context. Proposed structured result: {intent, slots, requiresClarification}; slots use typed values and may be absent, with context-based resolution and validation by game policy. This is a draft interface, not approved final field names or schema. Next: specify dialogue policy with concrete rules and test examples.
+
+## V1 dialogue policy — agreed direction (2026-12-10)
+Use a deterministic rule-based dialogue policy: validated LLM NLU proposes one intent and its slots; code resolves references, validates action preconditions, selects permitted NPC facts and response strategy, and applies explicit state updates. NLG verbalizes the selected result; it cannot change world state or decide victory. For ASK_LOCATION(keys), Emma may identify the last handler, Oliver may disclose an authorized clue, and the narrator may report nobody is present. Exact clue order remains provisional. SEARCH succeeds only when the resolved room, object and spatial relation match the actual key location; wrong searches do not complete the task. Correct direct guesses may succeed without mandatory dialogue steps. Language assistance, replay and repair do not execute gameplay actions. System control intents are routed independently of NPC-specific game rules.
+
+## M0 lesson 6 — proposed V1 statechart
+This is the next working design, pending review and framework/API verification, not implemented code.
+
+```mermaid
+stateDiagram-v2
+    [*] --> Initialize
+    Initialize --> Speak
+    Speak --> Listen: playback finished
+    Listen --> Understand: recognition result
+    Listen --> Repair: no input / ASR failure
+    Understand --> Decide: schema-valid intent
+    Understand --> Repair: invalid or ambiguous result
+    Decide --> Execute: permitted game action
+    Decide --> Assistance: language help
+    Decide --> Repair: missing slot / clarification
+    Decide --> Paused: pause
+    Decide --> Initialize: restart
+    Decide --> End: quit
+    Execute --> Generate: task ongoing
+    Execute --> Result: deterministic task success
+    Generate --> Speak: response ready
+    Generate --> Speak: safe fallback on service error
+    Repair --> Speak: clarification or retry prompt
+    Assistance --> Listen: examples played / pending turn restored
+    Paused --> Listen: resume
+    Result --> End: result spoken
+    End --> Initialize: restart (if enabled)
+```
+
+Keep dialogue control states separate from context data such as currentRoom, activeNPC, keyFound, disclosedClues and pendingClarification. A statechart transition responds to an event (e.g. SPEECH_FINISHED, ASR_RESULT, NLU_RESULT); guards check preconditions and actions update context. Store pending question across assistance and repair. Speech and example playback must not be interpreted as player input; V1 uses sequential listening and speaking, with barge-in deferred. Global restart/quit and paused-state controls need an explicit voice/UI route and cancellation of pending services. Exact event names, timeout handling, pause behavior, provider compatibility and final schemas remain open for technical design. No app implementation yet.
