@@ -10,3 +10,10 @@
 
 ## Evaluation
 Select a manageable number of measures: task completion, annotated intent accuracy, response latency and hint/repair counts; record peer feedback and limitations. Separate ASR errors from NLU errors. Do not equate task completion with real language learning. Obtain consent for any participant recordings and minimize stored personal information. Sample size, thresholds and cases TBD when scenario approved.
+
+## Beginner phrase support tests (V1)
+- Example phrases display Swedish and accurate English meaning/usage and play intelligible Swedish pronunciation; verify replay and slower playback if implemented.
+- Voice-only player can request phrase help and hear both English explanation and Swedish example without relying on the screen. Verify beginner English help path if implemented.
+- Examples match the current context, do not reveal hidden facts, and never require exact repetition for task progress.
+- Help playback does not trigger ASR self-recognition, execute a search or advance mission state; the pending turn resumes afterward.
+- Example exposure and prompted utterances are distinguishable from independent language use. Test with beginners or proxy users and report limitations.
